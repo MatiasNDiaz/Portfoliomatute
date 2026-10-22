@@ -12,7 +12,7 @@ type Props = {
 /** Numbered eyebrow on a hairline + large headline; used by every home section. */
 export function SectionHeading({ index, label, title, titleId, intro, className }: Props) {
   return (
-    <div className={cn("grid gap-8 lg:grid-cols-12 lg:gap-8", className)}>
+    <div className={cn("grid grid-cols-1 gap-8 *:min-w-0 lg:grid-cols-12 lg:gap-8", className)}>
       <div data-reveal className="flex items-center gap-3 lg:col-span-4 lg:items-start lg:pt-3">
         <span className="font-mono text-xs text-primary">({index})</span>
         <span className="h-px w-8 bg-border-strong" aria-hidden />

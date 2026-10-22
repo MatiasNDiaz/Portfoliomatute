@@ -71,12 +71,12 @@ export default async function ProjectPage({ params }: Props) {
             {t("back")}
           </Link>
 
-          <div className="mt-10 grid gap-10 lg:grid-cols-12 lg:items-end lg:gap-8">
+          <div className="mt-10 grid grid-cols-1 gap-10 *:min-w-0 lg:grid-cols-12 lg:items-end lg:gap-8">
             <div className="lg:col-span-8">
               <p className="fade-up eyebrow text-primary">
                 {project.index} · {project.tagline[locale]}
               </p>
-              <h1 className="font-semibold leading-[0.86] tracking-[-0.06em] text-[clamp(3.5rem,14vw,10rem)]">
+              <h1 className="font-semibold leading-[0.86] tracking-[-0.06em] text-[clamp(2.75rem,15vw,10rem)] lg:text-[clamp(6rem,9.5vw,10rem)]">
                 <span className="line-mask mt-4">
                   <span className="line-inner">{project.name}</span>
                 </span>
@@ -86,7 +86,7 @@ export default async function ProjectPage({ params }: Props) {
               </p>
             </div>
 
-            <dl className="fade-up grid grid-cols-2 gap-6 text-sm lg:col-span-4 lg:grid-cols-1" style={{ ["--i" as string]: 2 }}>
+            <dl className="fade-up grid grid-cols-2 gap-6 text-sm *:min-w-0 lg:col-span-4 lg:grid-cols-1" style={{ ["--i" as string]: 2 }}>
               <Meta term={t("year")}>{project.year}</Meta>
               <Meta term={t("category")}>{tw(`category.${project.category}`)}</Meta>
               {project.location && <Meta term={t("location")}>{project.location[locale]}</Meta>}
@@ -136,7 +136,7 @@ export default async function ProjectPage({ params }: Props) {
 
       {/* ---------- overview + approach ---------- */}
       <Reveal className="container-page pb-20 sm:pb-28">
-        <div className="grid gap-14 lg:grid-cols-12 lg:gap-8">
+        <div className="grid grid-cols-1 gap-14 *:min-w-0 lg:grid-cols-12 lg:gap-8">
           <Block title={t("overview")} className="lg:col-span-7">
             <div className="space-y-5">
               {project.description[locale].map((paragraph, i) => (
@@ -174,7 +174,7 @@ export default async function ProjectPage({ params }: Props) {
 
       {/* ---------- role, decisions, stack ---------- */}
       <Reveal className="container-page py-20 sm:py-28">
-        <div className="grid gap-14 lg:grid-cols-12 lg:gap-8">
+        <div className="grid grid-cols-1 gap-14 *:min-w-0 lg:grid-cols-12 lg:gap-8">
           <div className="space-y-14 lg:col-span-7">
             <Block title={t("role")}>
               <p className="text-heading">{project.role[locale]}</p>
@@ -210,7 +210,7 @@ export default async function ProjectPage({ params }: Props) {
         <div className="container-page flex items-end justify-between gap-6 py-16 sm:py-24">
           <div>
             <span className="eyebrow">{t("next")}</span>
-            <p className="mt-3 text-5xl font-semibold tracking-[-0.05em] text-heading sm:text-7xl lg:text-8xl">
+            <p className="mt-3 text-4xl font-semibold tracking-[-0.05em] text-heading sm:text-7xl lg:text-8xl">
               {next.name}
             </p>
             <p className="mt-2 text-muted-foreground">{next.tagline[locale]}</p>

@@ -12,7 +12,7 @@ export function FeatureBlocks({ groups, locale, className }: { groups: FeatureGr
   if (!titled) {
     const items = groups.flatMap((g) => g.items[locale]);
     return (
-      <ol className={cn("grid gap-px overflow-hidden rounded-xl border border-border bg-border sm:grid-cols-2 lg:grid-cols-3", className)}>
+      <ol className={cn("grid grid-cols-1 gap-px overflow-hidden rounded-xl border border-border bg-border *:min-w-0 sm:grid-cols-2 lg:grid-cols-3", className)}>
         {items.map((item, i) => (
           <li key={item} data-reveal className="flex flex-col gap-6 bg-background p-6 sm:p-8">
             <span className="font-mono text-xs text-primary">{String(i + 1).padStart(2, "0")}</span>
@@ -24,7 +24,7 @@ export function FeatureBlocks({ groups, locale, className }: { groups: FeatureGr
   }
 
   return (
-    <div className={cn("grid gap-px overflow-hidden rounded-xl border border-border bg-border md:grid-cols-2", className)}>
+    <div className={cn("grid grid-cols-1 gap-px overflow-hidden rounded-xl border border-border bg-border *:min-w-0 md:grid-cols-2", className)}>
       {groups.map((group, gi) => (
         <section key={group.title![locale]} data-reveal className="bg-background p-6 sm:p-8 lg:p-10">
           <div className="flex items-baseline gap-3">

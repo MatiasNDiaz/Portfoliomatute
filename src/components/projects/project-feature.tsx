@@ -24,7 +24,7 @@ export async function ProjectFeature({ project, locale, flip }: { project: Proje
   const titleId = `project-${project.slug}`;
 
   return (
-    <article aria-labelledby={titleId} className="grid items-center gap-10 lg:grid-cols-12 lg:gap-8">
+    <article aria-labelledby={titleId} className="grid grid-cols-1 items-center gap-10 *:min-w-0 lg:grid-cols-12 lg:gap-8">
       <MediaMotion className={cn("relative lg:col-span-8", flip && "lg:order-2")}>
         <div className={cn("group/media", flip ? "lg:pl-[12%]" : "lg:pr-[12%]")}>
           {project.cover && (

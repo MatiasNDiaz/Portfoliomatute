@@ -14,7 +14,7 @@ export async function About() {
     <Reveal as="section" id="about" aria-labelledby="about-title" className="container-page py-24 sm:py-32 lg:py-40">
       <SectionHeading index="01" label={t("label")} title={t("title")} titleId="about-title" />
 
-      <div className="mt-14 grid gap-12 lg:mt-20 lg:grid-cols-12 lg:gap-8">
+      <div className="mt-14 grid grid-cols-1 gap-12 *:min-w-0 lg:mt-20 lg:grid-cols-12 lg:gap-8">
         <div className="order-2 lg:order-1 lg:col-span-4">
           <div data-reveal>
             <h3 className="eyebrow mb-4">{t("factsLabel")}</h3>

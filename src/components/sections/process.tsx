@@ -24,7 +24,7 @@ export async function Process() {
             <div data-line className="size-full origin-top bg-primary lg:origin-left" />
           </div>
 
-          <ol className="relative grid gap-12 lg:grid-cols-5 lg:gap-8">
+          <ol className="relative grid grid-cols-1 gap-12 *:min-w-0 lg:grid-cols-5 lg:gap-8">
             {STEPS.map((step, i) => (
               <li key={step} data-reveal className="relative pl-10 lg:pt-12 lg:pl-0">
                 <span

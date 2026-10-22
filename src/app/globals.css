@@ -272,7 +272,12 @@
 
 /* Slow orbit around the hero portrait */
 .orbit {
-  animation: orbit 40s linear infinite;
+  animation: orbit 48s linear infinite;
+}
+
+/* inner ring turns the other way, a bit faster, so the two dots drift past each other */
+.orbit-reverse {
+  animation: orbit 32s linear infinite reverse;
 }
 
 @keyframes orbit {
@@ -338,6 +343,7 @@
   .fade-up,
   .scroll-cue,
   .orbit,
+  .orbit-reverse,
   .pulse-dot::after {
     animation: none;
   }

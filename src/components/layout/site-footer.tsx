@@ -9,7 +9,7 @@ export async function SiteFooter() {
 
   return (
     <footer className="border-t border-border">
-      <div className="container-page flex flex-col gap-6 py-8 text-sm text-muted-foreground md:flex-row md:items-center md:justify-between">
+      <div className="container-page flex flex-col gap-6 pt-8 pb-24 text-sm text-muted-foreground sm:pb-8 md:flex-row md:items-center md:justify-between md:pr-24">
         <p>
           © {year} {profile.name}. {t("footer.rights")}{" "}
           <span className="hidden sm:inline">{t("footer.built")}</span>

@@ -1,8 +1,8 @@
-import { ArrowUpRight, Briefcase, Mail, MessageCircle } from "lucide-react";
+import { ArrowUpRight, Briefcase } from "lucide-react";
 import { getTranslations } from "next-intl/server";
 
 import { Reveal } from "@/components/motion/reveal";
-import { GithubIcon, LinkedinIcon } from "@/components/ui/brand-icons";
+import { GithubIcon, GmailIcon, LinkedinIcon, WhatsappIcon } from "@/components/ui/brand-icons";
 import { cta } from "@/components/ui/cta";
 import { ExternalLink } from "@/components/ui/external-link";
 import { mailtoLink, profile, whatsappLink } from "@/data/profile";
@@ -14,11 +14,19 @@ export async function Contact() {
 
   const channels = [
     {
+      key: "whatsapp",
+      label: t("whatsapp"),
+      value: profile.phoneDisplay,
+      href: projectHref,
+      icon: WhatsappIcon,
+      external: true,
+    },
+    {
       key: "email",
       label: t("email"),
       value: profile.email,
       href: mailtoLink(),
-      icon: Mail,
+      icon: GmailIcon,
       external: false,
     },
     {
@@ -35,14 +43,6 @@ export async function Contact() {
       value: "MatiasNDiaz",
       href: profile.github,
       icon: GithubIcon,
-      external: true,
-    },
-    {
-      key: "whatsapp",
-      label: t("whatsapp"),
-      value: profile.phoneDisplay,
-      href: projectHref,
-      icon: MessageCircle,
       external: true,
     },
   ] as const;
@@ -74,19 +74,19 @@ export async function Contact() {
         <h2
           id="contact-title"
           data-reveal
-          className="mt-8 max-w-[14ch] text-[clamp(3rem,10vw,8.5rem)] font-semibold leading-[0.9] tracking-[-0.055em] text-band-foreground"
+          className="mt-8 max-w-[14ch] text-[clamp(2.5rem,11vw,8.5rem)] font-semibold leading-[0.92] tracking-[-0.055em] text-band-foreground hyphens-auto"
         >
           {t("title")}
         </h2>
 
-        <div className="mt-10 grid gap-12 lg:grid-cols-12 lg:gap-8">
+        <div className="mt-10 grid grid-cols-1 gap-12 *:min-w-0 lg:grid-cols-12 lg:gap-8">
           <div className="lg:col-span-6">
             <p data-reveal className="max-w-md text-lg leading-relaxed text-band-muted sm:text-xl">
               {t("lead")}
             </p>
             <div data-reveal className="mt-9 flex flex-col gap-3 sm:flex-row lg:flex-col xl:flex-row">
               <ExternalLink href={projectHref} className={cta({ variant: "band" })}>
-                <MessageCircle aria-hidden />
+                <WhatsappIcon aria-hidden />
                 {t("ctaProject")}
               </ExternalLink>
               <a href={jobHref} className={cta({ variant: "band-outline" })}>
@@ -105,8 +105,11 @@ export async function Contact() {
                 const inner = (
                   <>
                     <Icon className="size-5 shrink-0 text-band-accent" aria-hidden />
-                    <span className="w-24 shrink-0 text-sm text-band-muted">{label}</span>
-                    <span className="min-w-0 flex-1 truncate text-base font-medium sm:text-lg">{value}</span>
+                    {/* label stacks above the value on phones so long values (email) never get cut */}
+                    <span className="flex min-w-0 flex-1 flex-col gap-0.5 sm:flex-row sm:items-center sm:gap-4">
+                      <span className="text-xs text-band-muted sm:w-24 sm:shrink-0 sm:text-sm">{label}</span>
+                      <span className="text-[15px] font-medium [overflow-wrap:anywhere] sm:text-lg">{value}</span>
+                    </span>
                     <ArrowUpRight
                       className="size-4 shrink-0 text-band-muted transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-band-accent"
                       aria-hidden
@@ -114,7 +117,7 @@ export async function Contact() {
                   </>
                 );
                 const className =
-                  "group flex min-h-16 items-center gap-4 border-b border-band-border py-4 transition-colors hover:text-band-accent";
+                  "group flex min-h-16 items-center gap-3 border-b border-band-border py-4 transition-colors hover:text-band-accent";
                 return (
                   <li key={key}>
                     {external ? (

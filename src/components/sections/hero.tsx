@@ -24,7 +24,7 @@ export async function Hero() {
         className="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_70%_40%,transparent_0%,var(--background)_70%)]"
       />
 
-      <div className="container-page grid flex-1 grid-cols-1 items-center gap-y-10 pt-10 pb-8 lg:grid-cols-12 lg:gap-x-8 lg:pt-6">
+      <div className="container-page grid flex-1 grid-cols-1 items-center *:min-w-0 gap-y-10 pt-10 pb-8 lg:grid-cols-12 lg:gap-x-8 lg:pt-6">
         <div data-hero-title className="lg:col-span-7">
           <div className="fade-up mb-8 flex flex-wrap items-center gap-x-5 gap-y-3" style={delay(0)}>
             <span className="eyebrow">{t("eyebrow")}</span>
@@ -74,19 +74,18 @@ export async function Hero() {
           </div>
         </div>
 
-        <div data-hero-graphic className="relative mx-auto w-full max-w-[18rem] sm:max-w-sm lg:col-span-5 lg:max-w-sm 2xl:max-w-md">
-          <figure className="fade-up relative aspect-square" style={delay(3)}>
-            {/* orbit rings: a static hairline and a slowly rotating dashed ring with a blue dot */}
-            <span aria-hidden className="absolute inset-[-7%] rounded-full border border-border-strong/70" />
-            <span aria-hidden className="orbit absolute inset-[-14%] rounded-full border border-dashed border-primary/35">
-              <span className="absolute top-1/2 -right-1.5 size-3 -translate-y-1/2 rounded-full bg-primary" />
-            </span>
+        {/* The portrait takes 76% of this box, so the outer ring (±14%) always fits inside it
+            and is never clipped by the hero's overflow at any width. */}
+        <div data-hero-graphic className="relative mx-auto w-full max-w-88 sm:max-w-md lg:col-span-5 lg:max-w-none 2xl:max-w-xl">
+          <figure className="fade-up relative mx-auto aspect-square w-[76%]" style={delay(3)}>
+            <OrbitRing inset="-7%" className="orbit-reverse" dotSide="left" />
+            <OrbitRing inset="-14%" className="orbit" dotSide="right" />
             <Image
               src={profile.portrait.src}
               width={profile.portrait.width}
               height={profile.portrait.height}
               alt={t("portraitAlt")}
-              sizes="(min-width: 1024px) 28rem, (min-width: 640px) 24rem, 18rem"
+              sizes="(min-width: 1536px) 27rem, (min-width: 1024px) 30vw, (min-width: 640px) 21rem, 76vw"
               loading="eager"
               fetchPriority="high"
               className="relative size-full rounded-full border border-border object-cover object-[50%_22%] shadow-[0_30px_60px_-30px_rgb(16_42_86/0.45)]"
@@ -132,5 +131,35 @@ export async function Hero() {
         </div>
       </div>
     </HeroMotion>
+  );
+}
+
+/**
+ * Dotted orbit around the portrait with one blue "planet". The SVG stroke uses
+ * round caps on zero-length dashes, which renders as a ring of evenly spaced dots;
+ * non-scaling-stroke keeps the dots the same size at every ring diameter.
+ */
+function OrbitRing({ inset, className, dotSide }: { inset: string; className: string; dotSide: "left" | "right" }) {
+  return (
+    <span aria-hidden className={`absolute ${className}`} style={{ inset }}>
+      <svg viewBox="0 0 100 100" className="size-full overflow-visible">
+        <circle
+          cx="50"
+          cy="50"
+          r="49.5"
+          fill="none"
+          className="stroke-primary/45"
+          strokeWidth={2}
+          strokeLinecap="round"
+          strokeDasharray="0 7"
+          vectorEffect="non-scaling-stroke"
+        />
+      </svg>
+      <span
+        className={`absolute top-1/2 size-3 -translate-y-1/2 rounded-full bg-primary shadow-[0_0_0_4px_var(--background)] ${
+          dotSide === "right" ? "-right-1.5" : "-left-1.5"
+        }`}
+      />
+    </span>
   );
 }

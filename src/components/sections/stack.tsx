@@ -13,7 +13,7 @@ export async function Stack() {
     <Reveal as="section" id="stack" aria-labelledby="stack-title" className="container-page py-24 sm:py-32 lg:py-40">
       <SectionHeading index="03" label={t("label")} title={t("title")} intro={t("intro")} titleId="stack-title" />
 
-      <div className="mt-16 grid gap-x-8 gap-y-14 sm:grid-cols-2 lg:mt-24 lg:grid-cols-4">
+      <div className="mt-16 grid grid-cols-1 gap-x-8 gap-y-14 *:min-w-0 sm:grid-cols-2 lg:mt-24 lg:grid-cols-4">
         {GROUPS.map((group, gi) => (
           <div key={group} data-reveal>
             <div className="flex items-baseline justify-between border-b border-heading/80 pb-3">
