@@ -1,0 +1,154 @@
+{
+  "meta": {
+    "title": "Matías Díaz — Full-Stack Developer",
+    "description": "Portfolio de Matías Díaz, desarrollador full-stack en Argentina. Productos web completos con Next.js, React, TypeScript, NestJS y PostgreSQL."
+  },
+  "a11y": {
+    "skip": "Saltar al contenido",
+    "mainNav": "Navegación principal",
+    "openMenu": "Abrir menú",
+    "closeMenu": "Cerrar menú",
+    "menu": "Menú",
+    "newTab": "(se abre en una pestaña nueva)",
+    "home": "Matías Díaz, ir al inicio"
+  },
+  "nav": {
+    "about": "Perfil",
+    "work": "Proyectos",
+    "stack": "Stack",
+    "process": "Enfoque",
+    "contact": "Contacto"
+  },
+  "theme": {
+    "label": "Cambiar tema",
+    "toLight": "Activar tema claro",
+    "toDark": "Activar tema oscuro"
+  },
+  "locale": {
+    "label": "Idioma",
+    "es": "Español",
+    "en": "English"
+  },
+  "hero": {
+    "eyebrow": "Portfolio · Argentina",
+    "role": "Full-Stack Developer",
+    "lead": "Construyo productos web de punta a punta: interfaces cuidadas, APIs sólidas y datos bien modelados.",
+    "ctaWork": "Ver proyectos",
+    "ctaContact": "Contactarme",
+    "scroll": "Desplazate",
+    "status": "Abierto a empleo y proyectos freelance",
+    "selected": "Trabajo seleccionado",
+    "portraitAlt": "Retrato de Matías Díaz"
+  },
+  "about": {
+    "label": "Perfil",
+    "title": "Del primer píxel a la última consulta a la base de datos.",
+    "p1": "Soy desarrollador full-stack. Me interesa construir productos web completos: desde la interfaz que usa una persona hasta la API y la base de datos que la sostienen.",
+    "p2": "En el frontend trabajo con React, Next.js y TypeScript, con atención al detalle visual, la accesibilidad y el rendimiento. En el backend construyo APIs con NestJS, modelo datos en PostgreSQL con TypeORM e integro servicios como Cloudinary o el inicio de sesión con Google.",
+    "factsLabel": "En pocas palabras",
+    "facts": {
+      "base": "Base",
+      "baseValue": "Argentina",
+      "focus": "Foco",
+      "focusValue": "Full-stack · TypeScript",
+      "open": "Disponible para",
+      "openValue": "Empleo y proyectos freelance"
+    }
+  },
+  "work": {
+    "label": "Proyectos destacados",
+    "title": "Proyectos reales, publicados y en producción.",
+    "intro": "Dos productos publicados: una plataforma inmobiliaria full-stack y el sitio de un espacio de salud y bienestar.",
+    "role": "Mi participación",
+    "stack": "Tecnologías",
+    "caseStudy": "Ver caso de estudio",
+    "visit": "Visitar sitio",
+    "category": {
+      "fullstack": "Full-stack",
+      "frontend": "Frontend"
+    }
+  },
+  "project": {
+    "back": "Volver a proyectos",
+    "year": "Año",
+    "category": "Tipo",
+    "links": "Enlaces",
+    "role": "Mi participación",
+    "features": "Funcionalidades principales",
+    "decisions": "Decisiones técnicas",
+    "stack": "Tecnologías verificadas",
+    "gallery": "Versión móvil",
+    "next": "Siguiente proyecto",
+    "overview": "El proyecto",
+    "approach": "Enfoque del proyecto",
+    "location": "Ubicación"
+  },
+  "stack": {
+    "label": "Stack",
+    "title": "Herramientas que uso en proyectos reales.",
+    "intro": "Cada tecnología aparece junto a los proyectos donde la utilicé.",
+    "groups": {
+      "frontend": "Frontend",
+      "backend": "Backend",
+      "database": "Bases de datos",
+      "tooling": "Herramientas y flujo de trabajo"
+    }
+  },
+  "process": {
+    "label": "Enfoque",
+    "title": "Cómo abordo un proyecto.",
+    "intro": "Una forma de trabajar, no una receta: cada paso se adapta al tamaño y a la etapa del producto.",
+    "steps": {
+      "understand": {
+        "title": "Entender",
+        "body": "Antes de escribir código, aclaro qué problema resolvemos, para quién y cómo vamos a saber que funciona."
+      },
+      "plan": {
+        "title": "Planificar",
+        "body": "Defino el alcance, el modelo de datos y la arquitectura, y separo lo esencial de lo que puede esperar."
+      },
+      "build": {
+        "title": "Desarrollar",
+        "body": "Construyo en entregas pequeñas y visibles, con tipado estricto y componentes reutilizables."
+      },
+      "validate": {
+        "title": "Validar",
+        "body": "Pruebo en distintos dispositivos, reviso accesibilidad y rendimiento, y verifico los casos límite."
+      },
+      "improve": {
+        "title": "Mejorar",
+        "body": "Después de publicar, mido, escucho y ajusto. Un producto web nunca está terminado del todo."
+      }
+    }
+  },
+  "contact": {
+    "label": "Contacto",
+    "title": "¿Construimos algo juntos?",
+    "lead": "Si tenés un proyecto en mente o una oportunidad laboral, escribime. Respondo personalmente.",
+    "ctaProject": "Hablemos de tu proyecto",
+    "ctaJob": "Oportunidades laborales",
+    "whatsappMessage": "Hola Matías, estuve viendo tu portfolio y me gustaría conversar con vos sobre un proyecto.",
+    "jobSubject": "Oportunidad laboral",
+    "channels": "Otros canales",
+    "email": "Email",
+    "linkedin": "LinkedIn",
+    "github": "GitHub",
+    "whatsapp": "WhatsApp"
+  },
+  "footer": {
+    "rights": "Todos los derechos reservados.",
+    "built": "Diseñado y desarrollado con Next.js.",
+    "top": "Volver arriba"
+  },
+  "notFound": {
+    "code": "404",
+    "title": "Esta página no existe.",
+    "body": "Puede que el enlace esté roto o que la página se haya movido.",
+    "home": "Volver al inicio"
+  },
+  "error": {
+    "title": "Algo salió mal.",
+    "body": "Ocurrió un error inesperado al mostrar esta página.",
+    "retry": "Reintentar"
+  }
+}

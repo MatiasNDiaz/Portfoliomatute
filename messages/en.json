@@ -1,0 +1,154 @@
+{
+  "meta": {
+    "title": "Matías Díaz — Full-Stack Developer",
+    "description": "Portfolio of Matías Díaz, a full-stack developer based in Argentina. Complete web products built with Next.js, React, TypeScript, NestJS and PostgreSQL."
+  },
+  "a11y": {
+    "skip": "Skip to content",
+    "mainNav": "Main navigation",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "menu": "Menu",
+    "newTab": "(opens in a new tab)",
+    "home": "Matías Díaz, go to home page"
+  },
+  "nav": {
+    "about": "Profile",
+    "work": "Work",
+    "stack": "Stack",
+    "process": "Approach",
+    "contact": "Contact"
+  },
+  "theme": {
+    "label": "Change theme",
+    "toLight": "Switch to light theme",
+    "toDark": "Switch to dark theme"
+  },
+  "locale": {
+    "label": "Language",
+    "es": "Español",
+    "en": "English"
+  },
+  "hero": {
+    "eyebrow": "Portfolio · Argentina",
+    "role": "Full-Stack Developer",
+    "lead": "I build web products end to end: polished interfaces, solid APIs and well-modelled data.",
+    "ctaWork": "See my work",
+    "ctaContact": "Get in touch",
+    "scroll": "Scroll",
+    "status": "Open to full-time roles and freelance work",
+    "selected": "Selected work",
+    "portraitAlt": "Portrait of Matías Díaz"
+  },
+  "about": {
+    "label": "Profile",
+    "title": "From the first pixel to the last database query.",
+    "p1": "I’m a full-stack developer. I like building complete web products — from the interface people use to the API and database behind it.",
+    "p2": "On the frontend I work with React, Next.js and TypeScript, with close attention to visual detail, accessibility and performance. On the backend I build APIs with NestJS, model data in PostgreSQL with TypeORM, and integrate services such as Cloudinary and Google sign-in.",
+    "factsLabel": "At a glance",
+    "facts": {
+      "base": "Based in",
+      "baseValue": "Argentina",
+      "focus": "Focus",
+      "focusValue": "Full-stack · TypeScript",
+      "open": "Open to",
+      "openValue": "Full-time roles and freelance work"
+    }
+  },
+  "work": {
+    "label": "Featured work",
+    "title": "Real projects, live in production.",
+    "intro": "Two live products: a full-stack real estate platform and the website of a health and wellbeing centre.",
+    "role": "My role",
+    "stack": "Built with",
+    "caseStudy": "Read the case study",
+    "visit": "Visit site",
+    "category": {
+      "fullstack": "Full-stack",
+      "frontend": "Frontend"
+    }
+  },
+  "project": {
+    "back": "Back to work",
+    "year": "Year",
+    "category": "Type",
+    "links": "Links",
+    "role": "My role",
+    "features": "Key features",
+    "decisions": "Technical decisions",
+    "stack": "Verified stack",
+    "gallery": "On mobile",
+    "next": "Next project",
+    "overview": "The project",
+    "approach": "Project approach",
+    "location": "Location"
+  },
+  "stack": {
+    "label": "Stack",
+    "title": "Tools I use on real projects.",
+    "intro": "Each technology is listed next to the projects where I used it.",
+    "groups": {
+      "frontend": "Frontend",
+      "backend": "Backend",
+      "database": "Databases",
+      "tooling": "Tools and workflow"
+    }
+  },
+  "process": {
+    "label": "Approach",
+    "title": "How I approach a project.",
+    "intro": "A way of working rather than a recipe — each step adapts to the size and stage of the product.",
+    "steps": {
+      "understand": {
+        "title": "Understand",
+        "body": "Before writing code, I make sure we know what problem we’re solving, for whom, and how we’ll know it works."
+      },
+      "plan": {
+        "title": "Plan",
+        "body": "I define the scope, data model and architecture, and separate what’s essential from what can wait."
+      },
+      "build": {
+        "title": "Build",
+        "body": "I ship in small, visible increments, with strict typing and reusable components."
+      },
+      "validate": {
+        "title": "Validate",
+        "body": "I test across devices, review accessibility and performance, and check the edge cases."
+      },
+      "improve": {
+        "title": "Improve",
+        "body": "After launch, I measure, listen and refine. A web product is never entirely finished."
+      }
+    }
+  },
+  "contact": {
+    "label": "Contact",
+    "title": "Shall we build something together?",
+    "lead": "If you have a project in mind or a role to fill, drop me a line. I reply personally.",
+    "ctaProject": "Let’s talk about your project",
+    "ctaJob": "Job opportunities",
+    "whatsappMessage": "Hi Matías, I’ve been looking at your portfolio and I’d like to talk to you about a project.",
+    "jobSubject": "Job opportunity",
+    "channels": "Other channels",
+    "email": "Email",
+    "linkedin": "LinkedIn",
+    "github": "GitHub",
+    "whatsapp": "WhatsApp"
+  },
+  "footer": {
+    "rights": "All rights reserved.",
+    "built": "Designed and built with Next.js.",
+    "top": "Back to top"
+  },
+  "notFound": {
+    "code": "404",
+    "title": "This page doesn’t exist.",
+    "body": "The link may be broken, or the page may have moved.",
+    "home": "Back to home"
+  },
+  "error": {
+    "title": "Something went wrong.",
+    "body": "An unexpected error occurred while rendering this page.",
+    "retry": "Try again"
+  }
+}
