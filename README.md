@@ -35,4 +35,8 @@ Full-Stack Developer portfolio. Next.js 16 (App Router), React 19, TypeScript, T
 - Production domain (`NEXT_PUBLIC_SITE_URL`).
 - Confirm whether the AURIS visual design is also your work (currently the role only says frontend development).
 - KasApp and IFor Importados are not included: no public repository or live site was found.
-- Optional: education/experience, English level, Figma (in the GitHub bio but not visible in a project).
+- Optional: work experience, English level, Figma (in the GitHub bio but not visible in a project).
+
+## Credits
+
+- UTN emblem: Wikimedia Commons, [File:Loguito.svg](https://commons.wikimedia.org/wiki/File:Loguito.svg), licensed [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). Used to identify the university where the author studies.

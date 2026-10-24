@@ -44,7 +44,7 @@
   "about": {
     "label": "Perfil",
     "title": "Del primer píxel a la última consulta a la base de datos.",
-    "p1": "Soy desarrollador full-stack. Me interesa construir productos web completos: desde la interfaz que usa una persona hasta la API y la base de datos que la sostienen.",
+    "p1": "Soy desarrollador full-stack y estudiante de Ingeniería en Sistemas de Información en la UTN Facultad Regional Córdoba. Me interesa construir productos web completos: desde la interfaz que usa una persona hasta la API y la base de datos que la sostienen.",
     "p2": "En el frontend trabajo con React, Next.js y TypeScript, con atención al detalle visual, la accesibilidad y el rendimiento. En el backend construyo APIs con NestJS, modelo datos en PostgreSQL con TypeORM e integro servicios como Cloudinary o el inicio de sesión con Google.",
     "factsLabel": "En pocas palabras",
     "facts": {
@@ -54,6 +54,13 @@
       "focusValue": "Full-stack · TypeScript",
       "open": "Disponible para",
       "openValue": "Empleo y proyectos freelance"
+    },
+    "education": {
+      "label": "Formación",
+      "status": "Estudiante",
+      "degree": "Ingeniería en Sistemas de Información",
+      "institution": "Universidad Tecnológica Nacional",
+      "faculty": "Facultad Regional Córdoba"
     }
   },
   "work": {

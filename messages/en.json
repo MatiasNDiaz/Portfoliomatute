@@ -44,7 +44,7 @@
   "about": {
     "label": "Profile",
     "title": "From the first pixel to the last database query.",
-    "p1": "I’m a full-stack developer. I like building complete web products — from the interface people use to the API and database behind it.",
+    "p1": "I’m a full-stack developer and an Information Systems Engineering student at UTN, Córdoba Regional Faculty. I like building complete web products — from the interface people use to the API and database behind it.",
     "p2": "On the frontend I work with React, Next.js and TypeScript, with close attention to visual detail, accessibility and performance. On the backend I build APIs with NestJS, model data in PostgreSQL with TypeORM, and integrate services such as Cloudinary and Google sign-in.",
     "factsLabel": "At a glance",
     "facts": {
@@ -54,6 +54,13 @@
       "focusValue": "Full-stack · TypeScript",
       "open": "Open to",
       "openValue": "Full-time roles and freelance work"
+    },
+    "education": {
+      "label": "Education",
+      "status": "Student",
+      "degree": "Information Systems Engineering",
+      "institution": "National Technological University (UTN)",
+      "faculty": "Córdoba Regional Faculty"
     }
   },
   "work": {

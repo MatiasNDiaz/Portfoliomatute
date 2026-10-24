@@ -10,6 +10,22 @@ export function WhatsappIcon(props: SVGProps<SVGSVGElement>) {
   );
 }
 
+/**
+ * UTN emblem (Universidad Tecnológica Nacional).
+ * Source: Wikimedia Commons, "File:Loguito.svg", licensed CC BY 3.0
+ * https://commons.wikimedia.org/wiki/File:Loguito.svg
+ */
+export function UtnIcon(props: SVGProps<SVGSVGElement>) {
+  return (
+    <svg viewBox="0 0 601.39 719.72" fill="currentColor" {...props}>
+      <path
+        fillRule="evenodd"
+        d="M.56,719.72c0-144.79,103.27-266.22,239.87-294.34v-5.65H.56v-119.88h239.87v-5.42C103.49,266.54,0,145.01,0,0h120.43c0,78.14,50.25,144.9,119.99,169.68V0h119.88v169.68c69.85-24.79,120.1-91.54,120.1-169.68h120.43c0,145.01-103.61,266.54-240.53,294.43v5.42h239.87v119.88h-239.87v5.33c137.25,27.78,241.09,149.43,241.09,294.66h-120.44c0-78.38-50.58-145.34-120.65-169.91v169.91h-119.88v-169.59c-69.52,25.02-119.44,91.66-119.44,169.59H.56Z"
+      />
+    </svg>
+  );
+}
+
 export function GmailIcon(props: SVGProps<SVGSVGElement>) {
   return (
     <svg viewBox="0 0 24 24" fill="currentColor" {...props}>
