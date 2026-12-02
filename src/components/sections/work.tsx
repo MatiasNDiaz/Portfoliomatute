@@ -1,7 +1,7 @@
 import { getLocale, getTranslations } from "next-intl/server";
 
 import { Reveal } from "@/components/motion/reveal";
-import { ProjectFeature } from "@/components/projects/project-feature";
+import { ProjectCard } from "@/components/projects/project-card";
 import { SectionHeading } from "@/components/sections/section-heading";
 import { featuredProjects } from "@/data/projects";
 import type { Locale } from "@/i18n/routing";
@@ -17,10 +17,10 @@ export async function Work() {
           <SectionHeading index="02" label={t("label")} title={t("title")} intro={t("intro")} titleId="work-title" />
         </Reveal>
 
-        <div className="mt-20 space-y-32 sm:mt-28 lg:space-y-44">
-          {featuredProjects.map((project, i) => (
+        <div className="mt-12 space-y-10 sm:mt-16 sm:space-y-14 lg:space-y-16">
+          {featuredProjects.map((project) => (
             <Reveal key={project.slug}>
-              <ProjectFeature project={project} locale={locale} flip={i % 2 === 1} />
+              <ProjectCard project={project} locale={locale} />
             </Reveal>
           ))}
         </div>

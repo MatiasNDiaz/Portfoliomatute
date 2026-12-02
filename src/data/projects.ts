@@ -6,6 +6,9 @@ import type { Project } from "@/types/project";
  * public site and repositories (package.json, source tree, API controllers)
  * on 2026-10-22. Screenshots in /public/images/projects were captured from the
  * live sites that day.
+ * En Compañía was checked against its public repositories (EnCompa-iaFront and
+ * EnCompa-iaBack: package.json, routes, migrations and tests) on 2026-12-02,
+ * and its screenshots were captured from the live site that same day.
  */
 export const projects: Project[] = [
   {
@@ -297,6 +300,171 @@ export const projects: Project[] = [
       {
         label: { es: "Repositorio", en: "Repository" },
         url: "https://github.com/MatiasNDiaz/auris-frontend",
+      },
+    ],
+  },
+  {
+    slug: "en-compania",
+    index: "03",
+    name: "En Compañía",
+    featured: true,
+    category: "fullstack",
+    year: "2026",
+    tagline: {
+      es: "Sitio web y carta digital de un bar",
+      en: "Website and digital menu for a bar",
+    },
+    location: {
+      es: "La Cumbre, Córdoba, Argentina",
+      en: "La Cumbre, Córdoba, Argentina",
+    },
+    summary: {
+      es: "Sitio web y carta digital para un café, tapeo y bar de cocktails en las sierras de Córdoba, con un panel de administración para que el propio local actualice la carta, el plato del día, los horarios y las novedades sin depender de un desarrollador.",
+      en: "Website and digital menu for a coffee, tapas and cocktail bar in the Córdoba hills, with an admin panel so the team can update the menu, the daily special, opening hours and news without needing a developer.",
+    },
+    description: {
+      es: [
+        "En Compañía es un café, tapeo y bar de cocktails en La Cumbre, Córdoba. El sitio presenta el lugar, su historia y su equipo, y funciona como carta digital: cada sección de la carta tiene su propia página, con productos, precios y fotos, y se organiza según el momento del día.",
+        "Además de la carta, la web incluye el plato del día, los horarios con el estado de apertura del día, una galería y recorrido por el espacio, la formación del equipo en café y coctelería, novedades y una página de contacto con mapa. Los textos fijos del sitio están en español e inglés.",
+        "Todo el contenido que cambia seguido se administra desde un panel propio con acceso por usuario y rol: el local puede editar la carta (secciones, productos, fotos, stock y orden), cargar el plato del día, publicar novedades y modificar los horarios. Los cambios se reflejan en el sitio publicado sin volver a desplegar.",
+      ],
+      en: [
+        "En Compañía is a coffee, tapas and cocktail bar in La Cumbre, Córdoba. The site introduces the place, its story and its team, and works as a digital menu: every section of the menu has its own page with items, prices and photos, organised by time of day.",
+        "Beyond the menu, the site includes the daily special, opening hours with today’s status, a gallery and tour of the space, the team’s coffee and cocktail training, news, and a contact page with a map. All fixed site copy is available in Spanish and English.",
+        "Everything that changes often is managed from a custom admin panel with user and role-based access: the team can edit the menu (sections, items, photos, stock and order), set the daily special, publish news and update opening hours. Changes show up on the live site without a redeploy.",
+      ],
+    },
+    approach: {
+      es: "Darle al local una web que transmita la identidad de la marca y, al mismo tiempo, una herramienta de trabajo diaria: una carta digital siempre actualizada que el propio equipo pueda gestionar desde el celular, con la seguridad resuelta en la base de datos y un sitio rápido para quien lo visita.",
+      en: "To give the bar a website that conveys its brand and, at the same time, a day-to-day working tool: an always up-to-date digital menu the team can manage from their phone, with security enforced in the database and a fast site for visitors.",
+    },
+    features: [
+      {
+        title: { es: "Sitio público y carta digital", en: "Public site and digital menu" },
+        items: {
+          es: [
+            "Carta digital con una página por sección, productos, precios y fotos",
+            "Secciones de la carta organizadas por momento del día",
+            "Plato del día",
+            "Horarios con el estado de apertura del día",
+            "Galería y recorrido por el espacio",
+            "Historia del local, formación y equipo",
+            "Novedades y página de contacto con mapa",
+          ],
+          en: [
+            "Digital menu with a page per section, items, prices and photos",
+            "Menu sections organised by time of day",
+            "Daily special",
+            "Opening hours with today’s status",
+            "Gallery and tour of the space",
+            "The bar’s story, training and team",
+            "News and a contact page with a map",
+          ],
+        },
+      },
+      {
+        title: { es: "Panel de administración", en: "Admin panel" },
+        items: {
+          es: [
+            "Acceso con usuario y rol de administrador",
+            "Gestión de la carta: secciones, productos, fotos, stock y orden",
+            "Carga del plato del día",
+            "Publicación de novedades",
+            "Edición de horarios",
+            "Sección de ayuda con el manual del panel",
+          ],
+          en: [
+            "Sign-in with an admin role",
+            "Menu management: sections, items, photos, stock and order",
+            "Daily special editor",
+            "News publishing",
+            "Opening hours editor",
+            "Help section with the panel’s user guide",
+          ],
+        },
+      },
+      {
+        title: { es: "Experiencia", en: "Experience" },
+        items: {
+          es: [
+            "Sitio bilingüe español / inglés",
+            "Cambios del panel visibles en el sitio sin volver a desplegar",
+            "Diseño adaptable a celulares, tablets y computadoras",
+          ],
+          en: [
+            "Bilingual site, Spanish / English",
+            "Panel changes show up on the live site without a redeploy",
+            "Responsive design for phones, tablets and desktops",
+          ],
+        },
+      },
+    ],
+    role: {
+      es: "Desarrollo completo: frontend y panel en Next.js, modelo de datos, seguridad y almacenamiento en Supabase, y la dirección de arte del sitio a partir del manual de marca.",
+      en: "End-to-end development: the Next.js frontend and admin panel, the data model, security and storage on Supabase, and the site’s art direction based on the brand guidelines.",
+    },
+    decisions: {
+      es: [
+        "Sin servidor propio: la lógica de acceso vive en PostgreSQL con políticas RLS y migraciones SQL versionadas, probadas con tests pgTAP.",
+        "La clave de servicio nunca llega al frontend: el sitio usa solo la clave pública, protegida por RLS, y el panel verifica sesión y rol en el servidor.",
+        "Caché por etiquetas en Next.js que se invalida desde el panel al guardar, más Supabase Realtime para refrescar el sitio abierto cuando cambia el contenido.",
+        "Internacionalización con next-intl: los textos fijos en español e inglés y un script que verifica que no falten claves.",
+        "Tests end-to-end y de accesibilidad con Playwright y axe, en desktop y mobile.",
+      ],
+      en: [
+        "No custom server: access rules live in PostgreSQL as RLS policies and versioned SQL migrations, tested with pgTAP.",
+        "The service key never reaches the frontend: the site only uses the public key, protected by RLS, and the panel checks session and role on the server.",
+        "Tag-based caching in Next.js, invalidated from the panel on save, plus Supabase Realtime to refresh an open page when content changes.",
+        "Internationalisation with next-intl: fixed copy in Spanish and English, and a script that checks for missing keys.",
+        "End-to-end and accessibility tests with Playwright and axe, on desktop and mobile.",
+      ],
+    },
+    stack: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Supabase",
+      "PostgreSQL",
+      "Tailwind CSS",
+      "shadcn/ui",
+      "Base UI",
+      "React Hook Form",
+      "Zod",
+      "next-intl",
+      "Playwright",
+      "pgTAP",
+    ],
+    cover: {
+      src: "/images/projects/en-compania/home-desktop.webp",
+      width: 1920,
+      height: 1200,
+      device: "desktop",
+      alt: {
+        es: "Portada de En Compañía en escritorio: navegación con selector de idioma y botón «Nuestra carta», el logo y el titular «Donde los encuentros saben mejor.» sobre la fachada del local, y botones para ver la galería o la carta.",
+        en: "En Compañía home page on desktop: navigation with a language switcher and a “Nuestra carta” button, the logo and the headline “Donde los encuentros saben mejor.” over the bar’s façade, and buttons to view the gallery or the menu.",
+      },
+    },
+    gallery: [
+      {
+        src: "/images/projects/en-compania/home-mobile.webp",
+        width: 780,
+        height: 1688,
+        device: "mobile",
+        alt: {
+          es: "Portada de En Compañía en un celular.",
+          en: "En Compañía home page on a phone.",
+        },
+      },
+    ],
+    liveUrl: "https://www.en-compania.com/",
+    repos: [
+      {
+        label: { es: "Repositorio frontend", en: "Frontend repository" },
+        url: "https://github.com/MatiasNDiaz/EnCompa-iaFront",
+      },
+      {
+        label: { es: "Repositorio backend", en: "Backend repository" },
+        url: "https://github.com/MatiasNDiaz/EnCompa-iaBack",
       },
     ],
   },

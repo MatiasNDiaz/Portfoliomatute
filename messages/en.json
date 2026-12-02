@@ -58,15 +58,16 @@
     "education": {
       "label": "Education",
       "status": "Student",
-      "degree": "Information Systems Engineering",
+      "degree": "Information Systems Engineering — UTN (in progress)",
       "institution": "National Technological University (UTN)",
       "faculty": "Córdoba Regional Faculty"
-    }
+    },
+    "photoAlt": "Matías Díaz with his laptop in front of the sign of En Compañía, the bar he built the website for."
   },
   "work": {
     "label": "Featured work",
     "title": "Real projects, live in production.",
-    "intro": "Two live products: a full-stack real estate platform and the website of a health and wellbeing centre.",
+    "intro": "Three live products: a full-stack real estate platform, the website of a health and wellbeing centre, and a bar’s website with a digital menu and a self-managed admin panel.",
     "role": "My role",
     "stack": "Built with",
     "caseStudy": "Read the case study",

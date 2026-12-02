@@ -29,6 +29,9 @@ export const profile = {
   github: "https://github.com/MatiasNDiaz",
   // Optimized WebP generated from public/images/Matiportfolio.png
   portrait: { src: "/images/matias-diaz.webp", width: 1000, height: 1333 },
+  // About section photo, taken at En Compañía (La Cumbre). Pre-cropped 4:5 WebP at
+  // quality 95, served as-is (unoptimized) so it isn't re-compressed.
+  aboutPhoto: { src: "/images/about/matias-diaz-encompania.webp", width: 736, height: 920 },
   siteUrl: resolveSiteUrl(),
 } as const;
 
